@@ -22,6 +22,7 @@ Preferir una arquitectura de micro-servicios distribuidos?
       
           
   - Frontend
+    - vue vs. svelte
     - Gestión de contenidos desde el front
 
   - Servidor de Chat
