@@ -18,7 +18,7 @@ Preferir una arquitectura de micro-servicios distribuidos?
     - Keystone.js
       - Genera semi-automáticamente
       - API GraphQL
-      - PostgreSQL
+      - MongoDB
       
           
   - Frontend
