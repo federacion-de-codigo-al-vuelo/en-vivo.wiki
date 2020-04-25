@@ -22,5 +22,6 @@ Preferir una arquitectura de micro-servicios distribuidos?
       
           
   - Frontend
+    - Gestión de contenidos desde el front
+
   - Servidor de Chat
-  - Gestor de Contenidos (CMS)
