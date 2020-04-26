@@ -1,20 +1,33 @@
-En vivo
-
-### Servicios
-
-- Frontend
-- BAckend
-- [Co-Presencia](copresencia)
+# En vivo
 
 
-### Arquitectura de Información
+### Services
 
-- Usuario
-- Evento
+- [Frontend](https://github.com/federacion-de-codigo-al-vuelo/en-vivo-frontend/)
+- [Backend](https://github.com/federacion-de-codigo-al-vuelo/en-vivo-backend/)
+- [Co-Presence](services/copresence)
+
+
+### Information Architecture
+
+##### Site Map
+
+- Home
+- Events
+- Event
+- User account
+
+##### Entities
+
+- [User](entities/user)
+- [Act](entities/act)
+- [Event](entities/event)
+- [Town](entities/town)
+- [Country](entities/country)
 
 
 
-## Implementación
+## Implementation
 
 Preferir una arquitectura de micro-servicios distribuidos?
 

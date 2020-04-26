@@ -1,4 +1,0 @@
-# API
-
-- recibir mensajes
-- broadcast
