@@ -19,30 +19,8 @@
 
 ##### Entities
 
-- [User](entities/user)
-- [Act](entities/act)
-- [Event](entities/event)
-- [Town](entities/town)
-- [Country](entities/country)
+- [User](entities/user.md)
+- [Act](entities/act.md)
+- [Event](entities/event.md)
 
 
-
-## Implementation
-
-Preferir una arquitectura de micro-servicios distribuidos?
-
-
-
-- Sitio web
-  - Backend
-    - Keystone.js
-      - Genera semi-automáticamente
-      - API GraphQL
-      - MongoDB
-      
-          
-  - Frontend
-    - vue vs. svelte
-    - Gestión de contenidos desde el front
-
-  - Servidor de Chat
