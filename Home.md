@@ -19,8 +19,8 @@
 
 ##### Entities
 
-- [User](entities/user.wiki)
-- [Act](entities/act.wiki)
-- [Event](entities/event.wiki)
+- [User](user)
+- [Act](act)
+- [Event](event)
 
 
