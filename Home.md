@@ -5,7 +5,7 @@
 
 - [Frontend](https://github.com/federacion-de-codigo-al-vuelo/en-vivo-frontend/)
 - [Backend](https://github.com/federacion-de-codigo-al-vuelo/en-vivo-backend/)
-- [Co-Presence](services/copresence)
+- [Co-Presence](copresence)
 
 
 ### Information Architecture
