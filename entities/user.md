@@ -4,8 +4,8 @@
 - name - *Text*
 - lastName - *Text*
 - email - *Text*
-- role - *Text*
-- password - *Text*
+- role - *Select*
+- password - *Password*
 
 - bio - *Text*
 - birthDate - *Date*
